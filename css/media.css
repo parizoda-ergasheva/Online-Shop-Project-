@@ -1,0 +1,2266 @@
+@media (min-width: 0) and (max-width: 446.9px){
+.start .allPagesWidth{
+    padding: 0!important;
+}
+.left{
+    width: 40%;
+}
+.left a{
+    font-size: 6px!important;
+}
+.righ{
+    width: 50%;
+}
+.start .allPagesWidth .right select{
+    font-size: 6px!important;
+
+}
+.start .allPagesWidth .right select option{
+    font-size: 6px!important;
+}
+.verticalLine{
+    margin-top:3px!important ;
+    font-size: 5px!important;
+    height: 15px;
+}
+.right .logIn_signIn a{
+    font-size: 5px!important;
+}
+/* start end */
+/* search start */
+.search{
+    padding: 10px 0!important;
+    gap: 1px!important;
+}
+.logo{
+    width: 20%!important;
+}
+.logo a img {
+    width: 100%!important;
+}
+.searchInput{
+    width: 80%!important;
+}
+.searchInput select {
+    font-size: 6px!important;
+}
+.searchInput select option{
+    font-size: 6px!important;
+}
+.searchInput input{
+    height: 10px!important;
+    padding: 4.5px!important;
+}
+.search .searchInput .line {
+    height: 15px!important;
+}
+.search .searchInput .btnSearch{
+    height: 15px!important;
+}
+.search .searchInput .btnSearch img{
+    width: 10px!important;
+}
+.search .searchInput select{
+    height: 15px!important;
+}
+.icons {
+    width: 10%!important;
+    flex-direction: column;
+    gap: 2px!important;
+}
+.icons span{
+    font-size: 6px!important;
+    padding: 2px 3px!important;
+    top: -5px!important;
+    right: -9px!important;
+}
+.icons img{
+ width:  10px!important;
+}
+/* search end */
+/* navbar start */
+.categories{
+    width: 100%!important;
+}
+.navs{
+    display: none!important;
+}
+.reklamas{
+    flex-direction: column!important;
+}
+.reklamas .categories_list{
+    width: 100%!important;
+}
+.reklamas .reklama_block{
+    width: 100%!important;
+}
+.reklamas .reklama_block .box_rek .home-img{
+    width: 100%!important;
+    align-items: center!important;
+    flex-direction: column!important;
+    justify-content: center!important;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .collection{
+    font-size: 8px!important;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center!important;
+    
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .home-img-title{
+    font-size: 15px!important;
+    display: flex;
+    justify-content: center;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .cell{
+    font-size: 13px!important;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .buy{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+.home-img-shop{
+width: 150px;
+}
+.home-catalog{
+    justify-content: space-evenly!important;
+    flex-direction: row!important;
+    gap: 10px!important;
+}
+.home-catalog .home-catalog-1{
+    width: 60px!important;
+    height: 80px!important;
+    margin-bottom: 10px!important;
+}
+.home-catalog .home-catalog-1 img{
+    width: 20px;
+}
+.home-catalog .home-catalog-1 .home-catalog-price{
+    font-size: 8px!important;
+}
+.home-catalog .home-catalog-1 .home-catalog-name{
+    font-size: 8px!important;
+}
+.swip{
+    margin-top: 20px!important;
+}
+.swiper-slide{
+    width: 100%!important;
+}
+.swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+    bottom: 0px!important;
+    left: 0;
+    width: 100%;}
+.swiper-slide img{
+    width: 200px;
+    height: 120px;
+}
+
+/* navbar & reklama end */
+/* shipping start */
+.shipping{
+    flex-direction: column;
+    gap: 30px;
+}
+/* shipping end */
+
+/* modenr collection start */
+.new_colection{
+    justify-content: center!important;
+    flex-direction: column;
+    height: 500px!important;
+}
+.about{
+    flex-direction: column;
+    justify-content: center!important;
+    gap: 10px!important;
+}
+.modern_colection{
+    width: 100%;
+    height: 250px!important;
+    background-size: 100%;
+}
+.two_colection{
+    width: 100%;   
+    height: 250px!important;
+    left: 0px;
+}
+.modern_colection h2{
+font-size: 12px!important;
+  }
+  .p_one{
+    font-size: 10px!important;
+  }
+  .p_two{
+    font-size: 10px!important;
+
+  }
+  .two_colection h2{
+    font-size: 10px!important;  
+  }
+
+/* modenr collection end */
+
+/* sofas start */
+.TRENDING{
+    margin-top: 30px;
+}
+.seller h3{
+    font-size: 10px!important; 
+  }
+  .sofas_images{
+      flex-direction: column;
+  }
+  .sofas_images div:nth-child(1){
+    width: 100%;
+  }
+  .sofas_images div:nth-child(2){
+    width: 100%;
+  }
+  .sofas_images div:nth-child(3){
+    width: 100%;
+  }
+  .sofas_images div:nth-child(4){
+    width: 100%;
+  }
+  .sofas_images_1{
+    height: 400px!important;
+  }
+/* sofas end */
+/* chair start */
+
+.SPECIAL h1{
+    font-size: 30px!important; 
+}
+.livingroom_sofa{
+    justify-content: center!important;
+    flex-direction: column;
+    gap: 10px;
+}
+.LivingRoom_Furniture{
+    width: 100%;
+    height: 250px!important;
+    background-size: 100%;
+  }
+  .LivingRoom_Furniture h1{
+    top: 10px;
+    left: 20px;
+    font-size: 10px;
+    line-height: 14px;
+    }
+    .LivingRoom_Furniture p{
+      width: 40%;
+      top: 10px;
+      left: 20px;
+    font-size: 6px;
+    line-height: 9px;
+
+    }
+    .LivingRoom_Furniture .shop_btn{
+        font-size: 3px!important; 
+        width: 20px;
+      height: 10px;
+      margin-top: 10px;
+    }
+    .days{
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .day_btn{
+        font-size: 3px!important; 
+        width: 10px;
+      height: 10px;
+    }
+
+    .Modern_chair{
+        width: 100%;
+        height: 100%;
+        background-size: 100%;
+      }
+      .Modern_chair h1{
+
+        top: 10px;
+        left: 20px;
+        font-size: 10px;
+        line-height: 14px;
+      }
+      .Modern_chair p{
+        width: 40%;
+        top: 10px;
+        left: 20px;
+      font-size: 6px;
+      line-height: 9px;
+      }
+      .Modern_chair .shop_btn{
+        font-size: 3px!important; 
+        width: 20px;
+      height: 10px;
+      margin-top: 10px;
+      }
+
+/* chair end */
+/* 
+OUR PRODUCTS start */
+.OUR_PRODUCTS{
+    margin-top: 30px;
+}
+.Deals{
+    font-size: 8px!important; 
+}
+.chair_images{
+    flex-direction: column;
+}
+.chair_images div:nth-child(1){
+    width: 100%;
+  }
+  .chair_images div:nth-child(2){
+    width: 100%;
+  }
+  .chair_images div:nth-child(3){
+    width: 100%;
+  }
+  .chair_images div:nth-child(4){
+    width: 100%;
+  }
+  .sofas_images_1{
+    height: 400px!important;
+  }
+  .pages{
+     display: none;
+  }
+  
+/* OUR PRODUCTS end */
+/* customer start */
+.Customer h1{
+font-size: 15px!important;
+}
+.Co-founder{
+    width: 100%;
+}
+.Co-founder div:nth-child(1){
+    width: 10%;
+  }
+.Co-founder button{
+  font-size: 10px;
+  }
+.placeholder img{
+    width: 30px;
+    bottom: 20px;
+    }
+    .placeholder p{
+    font-size: 5px!important;
+    line-height: 150%;
+    }
+    .placeholder h1{
+     font-size: 8px!important;
+    line-height: 120%;
+    }
+    .placeholder h5{
+    font-size: 8px!important;
+    line-height: 125%;
+    }
+/* customer end */
+
+/* begineer start */
+.articles{
+    margin-top: 30px;
+ }
+.articles h1{
+    font-size: 16px;
+    }
+    .begineer{
+        margin-top: 5px;
+    }
+    .begineer_child_one p {
+        top: 30px;
+        left: 5px;
+      font-size: 4px;
+      line-height: 130%;
+      }
+      .begineer_child_one button{
+        width: 40px;
+        height: 10px;
+      font-size: 5px;
+      line-height: 130%;
+      }
+      .begineer_child_one h1 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 120%;
+      }
+      .begineer_child_one h5 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 130%;
+      }
+
+      .begineer_child_two p {
+        top: 30px;
+        left: 5px;
+      font-size: 4px;
+      line-height: 130%;
+      }
+      .begineer_child_two button{
+        width: 40px;
+        height: 10px;
+      font-size: 5px;
+      line-height: 130%;
+      }
+      .begineer_child_two h1 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 120%;
+      }
+      .begineer_child_two h5 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 130%;
+      }
+      .bench{
+        margin-top: 5px;
+      }
+      .bench_child_one p {
+        top: 30px;
+        left: 5px;
+      font-size: 4px;
+      line-height: 130%;
+      }
+      .bench_child_one button{
+        width: 40px;
+        height: 10px;
+      font-size: 5px;
+      line-height: 130%;
+      }
+      .bench_child_one h1 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 120%;
+      }
+      .bench_child_one h5 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 130%;
+      }
+
+      
+      .bench_child_two p {
+        top: 30px;
+        left: 5px;
+      font-size: 4px;
+      line-height: 130%;
+      }
+      .bench_child_two button{
+        width: 40px;
+        height: 10px;
+      font-size: 5px;
+      line-height: 130%;
+      }
+      .bench_child_two h1 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 120%;
+      }
+      .bench_child_two h5 {
+        top: 30px;
+        left: 5px;
+      font-size: 6px;
+      line-height: 130%;
+      }
+/* begineer end */
+/* footer start */
+.footer_start{
+    margin-top: 50px;
+}
+.footer_start_child_one{
+    gap: 4px;
+  }
+.footer_start_child_one img{
+    bottom: 4px;
+    }
+    .footer_start_child_one p{
+    font-size: 5px;
+    line-height: 11px;
+    }
+    .btn_fab{
+      gap: 5px;
+    }
+    .footer_start_child_two{
+      gap: 8px;
+    }
+    .footer_start_child_two h1{
+        font-size: 8px;
+    }
+    .footer_start_child_two p{
+      font-size: 6px;
+      line-height: 15px;
+    
+    }
+    .footer_start_child_three{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+    .footer_start_child_three p{
+    font-size: 8px;
+    line-height: 20px;
+    }
+    .footer_start_child_three h1{
+        font-size: 8px;
+    }
+    .footer_start_child_four p{
+    font-size: 8px;
+    line-height: 17px;
+    }
+    .footer_start_child_four h1{
+        font-size: 8px;
+    }
+    .btn_fab a i{
+        font-size: 6px;
+      }
+.hre{
+    margin-top: 30px!important;
+}
+.footer_end{
+    margin: 2px;
+  }
+.footer_end p{
+    font-size: 6px!important;
+}
+.footer_end ul {
+    display: flex;
+    gap: 4px;
+  }
+  .footer_end p{
+  font-size: 6px;
+  }
+  .footer_end ul li a{
+  font-size: 6px;
+
+  }
+/* footer end */
+}
+
+
+
+@media (min-width: 447px) and (max-width: 768.9px){
+    .start .allPagesWidth{
+        padding: 0!important;
+    }
+    .left{
+        width: 40%;
+    }
+    .left a{
+        font-size: 6px!important;
+    }
+    .righ{
+        width: 50%;
+    }
+    .start .allPagesWidth .right select{
+        font-size: 6px!important;
+    
+    }
+    .start .allPagesWidth .right select option{
+        font-size: 6px!important;
+    }
+    .verticalLine{
+        margin-top:3px!important ;
+        font-size: 5px!important;
+        height: 15px;
+    }
+    .right .logIn_signIn a{
+        font-size: 5px!important;
+    }
+    /* start end */
+    /* search start */
+    .search{
+        padding: 10px 0!important;
+        gap: 1px!important;
+    }
+    .logo{
+        width: 20%!important;
+    }
+    .logo a img {
+        width: 100%!important;
+    }
+    .searchInput{
+        width: 80%!important;
+    }
+    .searchInput select {
+        font-size: 6px!important;
+    }
+    .searchInput select option{
+        font-size: 6px!important;
+    }
+    .searchInput input{
+        height: 10px!important;
+        padding: 4.5px!important;
+    }
+    .search .searchInput .line {
+        height: 15px!important;
+    }
+    .search .searchInput .btnSearch{
+        height: 15px!important;
+    }
+    .search .searchInput .btnSearch img{
+        width: 10px!important;
+    }
+    .search .searchInput select{
+        height: 15px!important;
+    }
+    .icons {
+        width: 10%!important;
+        flex-direction: column;
+        gap: 2px!important;
+    }
+    .icons span{
+        font-size: 6px!important;
+        padding: 2px 3px!important;
+        top: -5px!important;
+        right: -9px!important;
+    }
+    .icons img{
+     width:  10px!important;
+    }
+    /* search end */
+    /* navbar start */
+    .categories{
+        width: 100%!important;
+    }
+    .navs{
+        display: none!important;
+    }
+    .reklamas{
+        flex-direction: column!important;
+    }
+    .reklamas .categories_list{
+        width: 100%!important;
+    }
+    .reklamas .reklama_block{
+        width: 100%!important;
+    }
+    .reklamas .reklama_block .box_rek .home-img{
+        width: 100%!important;
+        align-items: center!important;
+        flex-direction: column!important;
+        justify-content: center!important;
+    }
+    .reklamas .reklama_block .box_rek .home-img .home-text .collection{
+        font-size: 8px!important;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center!important;
+        
+    }
+    .reklamas .reklama_block .box_rek .home-img .home-text .home-img-title{
+        font-size: 15px!important;
+        display: flex;
+        justify-content: center;
+    }
+    .reklamas .reklama_block .box_rek .home-img .home-text .cell{
+        font-size: 13px!important;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+    }
+    .reklamas .reklama_block .box_rek .home-img .home-text .buy{
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+        margin-left: 50px;
+    }
+    .home-img-shop{
+    width: 150px;
+    }
+    .home-catalog{
+        justify-content: space-evenly!important;
+        flex-direction: row!important;
+        gap: 10px!important;
+    }
+    .home-catalog .home-catalog-1{
+        width: 60px!important;
+        height: 80px!important;
+        margin-bottom: 10px!important;
+    }
+    .home-catalog .home-catalog-1 img{
+        width: 20px;
+    }
+    .home-catalog .home-catalog-1 .home-catalog-price{
+        font-size: 8px!important;
+    }
+    .home-catalog .home-catalog-1 .home-catalog-name{
+        font-size: 8px!important;
+    }
+    .swip{
+        margin-top: 20px!important;
+    }
+    .swiper-slide{
+        width: 100%!important;
+    }
+    .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+        bottom: 0px!important;
+        left: 0;
+        width: 100%;}
+    .swiper-slide img{
+        width: 200px;
+        height: 200px;
+    }
+    
+    /* navbar & reklama end */
+    /* shipping start */
+    .shipping{
+        margin-top: 40px;
+      }
+    .shipping{
+        flex-direction: column;
+        gap: 30px;
+    }
+    /* shipping end */
+    
+    /* modenr collection start */
+    .new_colection{
+      justify-content: center!important;
+      flex-direction: column;
+      height: 200px!important;
+  }
+  .about{
+      justify-content: center!important;
+      gap: 10px!important;
+  }
+  .modern_colection{
+      width: 100%;
+      height: 100%!important;
+      background-size: cover!important;
+  }
+  .two_colection{
+      width: 100%;   
+      height: 200px!important;
+      left: 0px;
+  }
+    .modern_colection h2{
+    font-size: 12px!important;
+      }
+      .p_one{
+        font-size: 10px!important;
+      }
+      .p_two{
+        font-size: 10px!important;
+    
+      }
+      .two_colection h2{
+        font-size: 10px!important;  
+      }
+    
+    /* modenr collection end */
+    
+    /* sofas start */
+    .TRENDING{
+        margin-top: 30px;
+    }
+    .seller h3{
+        font-size: 10px!important; 
+      }
+      .sofas_images{
+          flex-direction: column;
+          margin-left: 120px;
+      }
+      .sofas_images div:nth-child(1){
+        width: 100%;
+      }
+      .sofas_images div:nth-child(2){
+        width: 100%;
+      }
+      .sofas_images div:nth-child(3){
+        width: 100%;
+      }
+      .sofas_images div:nth-child(4){
+        width: 100%;
+      }
+      .sofas_images_1{
+        height: 400px!important;
+      }
+      .btn_icon{
+        left: 10px;
+      }
+    /* sofas end */
+    /* chair start */
+    
+    .SPECIAL h1{
+        font-size: 30px!important; 
+    }
+    .livingroom_sofa{
+        justify-content: center!important;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .LivingRoom_Furniture{
+        width: 100%;
+        height: 300px!important;
+        background-size: 100%;
+      }
+      .LivingRoom_Furniture h1{
+        top: 10px;
+        left: 20px;
+        font-size: 17px;
+        line-height: 15px;
+        }
+        .LivingRoom_Furniture p{
+          width: 40%;
+          top: 10px;
+          left: 20px;
+        font-size: 12px;
+        line-height: 16px;
+    
+        }
+        .LivingRoom_Furniture .shop_btn{
+            font-size: 5px!important; 
+            width: 40px;
+          height: 10px;
+          margin-top: 10px;
+        }
+        .days{
+          gap: 10px;
+          margin-top: 10px;
+        }
+        .day_btn{
+            font-size: 5px!important; 
+            width: 20px;
+          height: 20px;
+        }
+    
+        .Modern_chair{
+            width: 100%;
+            height: 300px!important;
+            background-size: 100%;
+          }
+          .Modern_chair h1{
+    
+            top: 10px;
+            left: 20px;
+            font-size: 17px;
+            line-height: 14px;
+          }
+          .Modern_chair p{
+            width: 40%;
+            top: 10px;
+            left: 20px;
+          font-size: 12px;
+          line-height: 16px;
+          }
+          .Modern_chair .shop_btn{
+            font-size: 5px!important; 
+            width: 40px;
+          height: 10px;
+          margin-top: 10px;
+          }
+    
+    /* chair end */
+    /* 
+    OUR PRODUCTS start */
+    .OUR_PRODUCTS{
+        margin-top: 30px;
+    }
+    .Deals{
+        font-size: 8px!important; 
+    }
+    .chair_images{
+      justify-content: center;
+        flex-direction: column;
+        margin-left: 120px;
+    }
+    .chair_images div:nth-child(1){
+        width: 100%;
+      }
+      .chair_images div:nth-child(2){
+        width: 100%;
+      }
+      .chair_images div:nth-child(3){
+        width: 100%;
+      }
+      .chair_images div:nth-child(4){
+        width: 100%;
+      }
+      .chair_images_1{
+        height: 400px!important;
+      }
+      .chair_images .btn_icon{
+        left: 10px;
+      }
+      .pages{
+         display: none;
+      }
+      
+    /* OUR PRODUCTS end */
+    /* customer start */
+    .Customer h1{
+    font-size: 20px!important;
+    }
+    .Co-founder{
+        width: 100%;
+    }
+    .Co-founder div:nth-child(1){
+        width: 10%;
+      }
+    .Co-founder button{
+      font-size: 25px;
+      }
+    .placeholder img{
+        width: 40px;
+        bottom: 20px;
+        }
+        .placeholder p{
+        font-size: 10px!important;
+        line-height: 150%;
+        }
+        .placeholder h1{
+         font-size: 12px!important;
+        line-height: 120%;
+        }
+        .placeholder h5{
+        font-size: 10px!important;
+        line-height: 125%;
+        }
+    /* customer end */
+    
+    /* begineer start */
+    .articles{
+        margin-top: 30px;
+     }
+    .articles h1{
+        font-size: 16px;
+        }
+        .begineer{
+            margin-top: 5px;
+        }
+        .begineer_child_one p {
+            top: 40px;
+            left: 9px;
+          font-size: 12px;
+          line-height: 130%;
+          }
+          .begineer_child_one button{
+            width: 60px;
+            height: 10px;
+          font-size: 9px;
+          line-height: 130%;
+          }
+          .begineer_child_one h1 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 120%;
+          }
+          .begineer_child_one h5 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 130%;
+          }
+    
+          .begineer_child_two p {
+            top: 40px;
+            left: 9px;
+          font-size: 12px;
+          line-height: 130%;
+          }
+          .begineer_child_two button{
+            width: 60px;
+            height: 10px;
+          font-size: 9px;
+          line-height: 130%;
+          }
+          .begineer_child_two h1 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 120%;
+          }
+          .begineer_child_two h5 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 130%;
+          }
+          .bench{
+            margin-top: 5px;
+          }
+          .bench_child_one p {
+            top: 40px;
+            left: 9px;
+          font-size: 12px;
+          line-height: 130%;
+          }
+          .bench_child_one button{
+            width: 60px;
+            height: 10px;
+          font-size: 9px;
+          line-height: 130%;
+          }
+          .bench_child_one h1 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 120%;
+          }
+          .bench_child_one h5 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 130%;
+          }
+    
+          
+          .bench_child_two p {
+            top: 40px;
+            left: 9px;
+          font-size: 12px;
+          line-height: 130%;
+          }
+          .bench_child_two button{
+            width: 60px;
+            height: 10px;
+          font-size: 9px;
+          line-height: 130%;
+          }
+          .bench_child_two h1 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 120%;
+          }
+          .bench_child_two h5 {
+            top: 40px;
+            left: 9px;
+          font-size: 13px;
+          line-height: 130%;
+          }
+    /* begineer end */
+    /* footer start */
+    .footer_start{
+        margin-top: 50px;
+    }
+    .footer_start_child_one{
+        gap: 1px;
+      }
+    .footer_start_child_one img{
+        bottom: 8px;
+        }
+        .footer_start_child_one p{
+        font-size: 8px;
+        line-height: 15px;
+        }
+        .btn_fab{
+          gap: 5px;
+        }
+        .footer_start_child_two{
+          gap: 8px;
+          width: 15%!important;
+        }
+        .footer_start_child_two h1{
+            font-size: 18px;
+        }
+        .footer_start_child_two p{
+          font-size: 10px;
+          line-height: 15px;
+        
+        }
+        .footer_start_child_three{
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+          }
+        .footer_start_child_three p{
+        font-size: 10px;
+        line-height: 20px;
+        }
+        .footer_start_child_three h1{
+            font-size: 18px;
+        }
+        .footer_start_child_four p{
+        font-size: 10px;
+        line-height: 17px;
+        }
+        .footer_start_child_four h1{
+            font-size: 18px;
+        }
+        .btn_fab a i{
+            font-size: 12px;
+          }
+    .hre{
+        margin-top: 30px!important;
+    }
+    .footer_end{
+        margin: 2px;
+      }
+    .footer_end p{
+        font-size: 10px!important;
+    }
+    .footer_end ul {
+        display: flex;
+        gap: 8px;
+      }
+      .footer_end p{
+      font-size: 6px;
+      }
+      .footer_end ul li a{
+      font-size: 10px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 989.9px){
+  .start .allPagesWidth{
+    padding: 0!important;
+}
+.left{
+    width: 40%;
+}
+.left a{
+    font-size: 12px!important;
+}
+.righ{
+    width: 50%;
+}
+.start .allPagesWidth .right select{
+    font-size: 12px!important;
+
+}
+.start .allPagesWidth .right select option{
+    font-size: 12px!important;
+}
+.verticalLine{
+    margin-top:3px!important ;
+    font-size: 5px!important;
+    height: 15px;
+}
+.right .logIn_signIn a{
+    font-size: 12px!important;
+}
+/* start end */
+/* search start */
+.search{
+    padding: 10px 0!important;
+    gap: 1px!important;
+}
+.logo{
+    width: 20%!important;
+}
+.logo a img {
+    width: 100%!important;
+}
+.searchInput{
+    width: 70%!important;
+}
+.searchInput select {
+    font-size: 12px!important;
+}
+.searchInput select option{
+    font-size: 12px!important;
+}
+.searchInput input{
+    height: 30px!important;
+    padding: 4.5px!important;
+}
+.search .searchInput .line {
+    height: 30px!important;
+}
+.search .searchInput .btnSearch{
+    height: 30px!important;
+}
+.search .searchInput .btnSearch img{
+    width: 10px!important;
+}
+.search .searchInput select{
+    height: 30px!important;
+}
+.icons {
+    width: 10%!important;
+    /* flex-direction: column; */
+    gap: 7px!important;
+}
+.icons span{
+    font-size: 6px!important;
+    padding: 1px 3px!important;
+    top: -3px!important;
+    right: -6px!important;
+}
+.icons img{
+ width:  10px!important;
+}
+/* search end */
+/* navbar start */
+
+.reklamas .reklama_block .box_rek .home-img .home-text .collection{
+    font-size: 15px!important;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center!important;
+    
+}
+
+.reklamas .categories_list ul li {
+  padding:5px 10px;
+}
+.reklamas .categories_list ul li a {
+  font-size: 10px;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .home-img-title{
+    font-size: 20px!important;
+    display: flex;
+    justify-content: center;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .cell{
+    font-size: 17px!important;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .buy{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+.home-catalog{
+    gap: 10px!important;
+}
+.home-catalog .home-catalog-1{
+    width: 100px!important;
+    height: 80px!important;
+    margin-bottom: 10px!important;
+}
+.home-catalog .home-catalog-1 img{
+    width: 40px;
+}
+.home-catalog .home-catalog-1 .home-catalog-price{
+    font-size: 8px!important;
+}
+.home-catalog .home-catalog-1 .home-catalog-name{
+    font-size: 7px!important;
+}
+.swip{
+    margin-top: 20px!important;
+}
+.swiper-slide{
+    width: 100%!important;
+}
+.swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+    bottom: 0px!important;
+    left: 0;
+    width: 100%;
+  }
+.swiper-slide img{
+    width: 300px;
+    height: 300px;
+}
+
+/* navbar & reklama end */
+/* shipping start */
+.shipping{
+    margin-top: 60px;
+  }
+.shipping .payment h1{
+font-size: 16px;
+}
+.shipping .payment p{
+  font-size: 12px;
+}
+
+/* shipping end */
+
+/* modenr collection start */
+.new_colection{
+  justify-content: center!important;
+  flex-direction: column;
+}
+.about{
+  justify-content: center!important;
+  gap: 10px!important;
+}
+.modern_colection{
+  width: 49%;
+  height: 100%!important;
+  background-size: 100%;
+}
+.two_colection{
+  width: 49%;   
+height: 70%;
+  left: 0px;
+}
+.modern_colection h2{
+font-size: 14px!important;
+  }
+  .p_one{
+    font-size: 12px!important;
+  }
+  .p_two{
+    font-size: 12px!important;
+
+  }
+  .two_colection h2{
+    font-size: 12px!important;  
+  }
+
+/* modenr collection end */
+
+/* sofas start */
+.TRENDING{
+    margin-top: 30px;
+}
+
+
+  .sofas_images_1{
+    height: 300px!important;
+  }
+  .sofas_images .sofas_images_1 img{
+    width: 160px;
+  }
+  .sofas_images .sofas_images_1 h3{
+    bottom: 110px;
+    font-size: 15px;
+    line-height: 120%;
+  }
+  .sofas_images .sofas_images_1 p{
+    bottom: 110px;
+  font-size: 12px;
+  line-height: 130%;
+  }
+  .sofas_images .sofas_images_1 h4{
+    bottom: 175px;
+    width: 40px;
+    height: 20px;
+  }
+  .fontee{
+    bottom: 110px!important;
+    font-size: 14px!important;
+  }
+  .sofas_images .sofas_images_1 del{
+    bottom:110px!important;
+    font-size: 14px!important;
+  }
+  .sofas_images .sofas_images_1 .btn_icon button i{
+    font-size: 10px;
+  }
+  .sofas_images .sofas_images_1 .btn_icon{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    bottom: 130px;
+    left: 10px;
+    border: none;
+    gap: 8px;
+  }
+  .sofas_images .sofas_images_1 .btn_icon button{
+    width: 20px;
+    height: 20px;
+  }
+  
+/* sofas end */
+/* chair start */
+
+.SPECIAL h1{
+    font-size: 30px!important; 
+}
+.livingroom_sofa{
+    justify-content: center!important;
+    gap: 10px;
+}
+.LivingRoom_Furniture{
+    width: 100%;
+    height: 400px!important;
+    background-size: 100%;
+  }
+  .LivingRoom_Furniture h1{
+    top: 10px;
+    left: 20px;
+    font-size: 17px;
+    line-height: 15px;
+    }
+    .LivingRoom_Furniture p{
+      width: 40%;
+      top: 10px;
+      left: 20px;
+    font-size: 12px;
+    line-height: 16px;
+
+    }
+    .LivingRoom_Furniture .shop_btn{
+        font-size: 5px!important; 
+        width: 40px;
+      height: 10px;
+      margin-top: 10px;
+    }
+    .days{
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .day_btn{
+        font-size: 5px!important; 
+        width: 20px;
+      height: 20px;
+    }
+
+    .Modern_chair{
+        width: 100%;
+        height: 300px!important;
+        background-size: 100%;
+      }
+      .Modern_chair h1{
+
+        top: 10px;
+        left: 20px;
+        font-size: 17px;
+        line-height: 14px;
+      }
+      .Modern_chair p{
+        width: 40%;
+        top: 10px;
+        left: 20px;
+      font-size: 12px;
+      line-height: 16px;
+      }
+      .Modern_chair .shop_btn{
+        font-size: 5px!important; 
+        width: 40px;
+      height: 10px;
+      margin-top: 10px;
+      }
+
+/* chair end */
+/* 
+OUR PRODUCTS start */
+.OUR_PRODUCTS{
+    margin-top: 30px;
+}
+  .chair_images_1{
+    height: 300px!important;
+  }
+  .chair_images .chair_images_1 img{
+    width: 160px;
+  }
+  .chair_images .chair_images_1 h3{
+    bottom: 110px;
+    font-size: 15px;
+    line-height: 120%;
+  }
+  .chair_images .chair_images_1 p{
+    bottom: 110px;
+  font-size: 12px;
+  line-height: 130%;
+  }
+  .chair_images .chair_images_1 h4{
+    bottom: 175px;
+    width: 40px;
+    height: 20px;
+  }
+  .fontee{
+    bottom: 110px!important;
+    font-size: 14px!important;
+  }
+  .chair_images .chair_images_1 del{
+    bottom:110px!important;
+    font-size: 14px!important;
+  }
+  .chair_images .chair_images_1 .btn_icon button i{
+    font-size: 10px;
+  }
+  .chair_images .chair_images_1 .btn_icon{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    bottom: 130px;
+    left: 10px;
+    border: none;
+    gap: 8px;
+  }
+  .chair_images .chair_images_1 .btn_icon button{
+    width: 20px;
+    height: 20px;
+  }
+  .pages{
+    margin-top: 50px;
+     width: 100%;
+   }
+   
+   .pages_child_two{
+     gap: 100px;
+   }
+   .page_btn{
+     width: 130px;
+     height: 30px;
+   font-size: 15px;
+   margin-left: 100px;
+   }
+   .etcet{
+     gap: 10px;
+   }
+   .etcet button{
+   font-size: 15px;
+  width: 50px;
+  height: 30px;
+   }
+  
+/* OUR PRODUCTS end */
+/* customer start */
+.Customer h1{
+font-size: 24px!important;
+}
+.Co-founder{
+    width: 100%;
+}
+.Co-founder div:nth-child(1){
+    width: 10%;
+  }
+.Co-founder button{
+  font-size: 40px;
+  }
+.placeholder img{
+    width: 60px;
+    bottom: 30px;
+    }
+    .placeholder p{
+    font-size: 14px!important;
+    line-height: 150%;
+    }
+    .placeholder h1{
+     font-size: 16px!important;
+    line-height: 120%;
+    }
+    .placeholder h5{
+    font-size: 15px!important;
+    line-height: 125%;
+    }
+/* customer end */
+
+/* begineer start */
+.articles{
+    margin-top: 30px;
+ }
+.articles h1{
+    font-size: 16px;
+    }
+    .begineer{
+        margin-top: 5px;
+    }
+    .begineer_child_one p {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 130%;
+      }
+      .begineer_child_one button{
+        width: 80px;
+        height: 13px;
+      font-size: 10px;
+      line-height: 130%;
+      }
+      .begineer_child_one h1 {
+        top: 40px;
+        left: 9px;
+      font-size: 16px;
+      line-height: 120%;
+      }
+      .begineer_child_one h5 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 130%;
+      }
+
+      .begineer_child_two p {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 130%;
+      }
+      .begineer_child_two button{
+        width: 80px;
+        height: 13px;
+      font-size: 10px;
+      line-height: 130%;
+      }
+      .begineer_child_two h1 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 120%;
+      }
+      .begineer_child_two h5 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 130%;
+      }
+      .bench{
+        margin-top: 5px;
+      }
+      .bench_child_one p {
+        top: 40px;
+        left: 9px;
+      font-size: 16px;
+      line-height: 130%;
+      }
+      .bench_child_one button{
+        width: 80px;
+        height: 13px;
+      font-size: 10px;
+      line-height: 130%;
+      }
+      .bench_child_one h1 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 120%;
+      }
+      .bench_child_one h5 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 130%;
+      }
+
+      
+      .bench_child_two p {
+        top: 40px;
+        left: 9px;
+      font-size: 16px;
+      line-height: 130%;
+      }
+      .bench_child_two button{
+        width: 80px;
+        height: 13px;
+      font-size: 10px;
+      line-height: 130%;
+      }
+      .bench_child_two h1 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 120%;
+      }
+      .bench_child_two h5 {
+        top: 40px;
+        left: 9px;
+      font-size: 15px;
+      line-height: 130%;
+      }
+/* begineer end */
+/* footer start */
+.footer_start{
+    margin-top: 50px;
+}
+.footer_start_child_one{
+    gap: 1px;
+  }
+.footer_start_child_one img{
+    bottom: 8px;
+    }
+    .footer_start_child_one p{
+    font-size: 8px;
+    line-height: 15px;
+    }
+    .btn_fab{
+      gap: 5px;
+    }
+    .footer_start_child_two{
+      gap: 8px;
+      width: 15%!important;
+    }
+    .footer_start_child_two h1{
+        font-size: 18px;
+    }
+    .footer_start_child_two p{
+      font-size: 10px;
+      line-height: 15px;
+    
+    }
+    .footer_start_child_three{
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+    .footer_start_child_three p{
+    font-size: 10px;
+    line-height: 20px;
+    }
+    .footer_start_child_three h1{
+        font-size: 18px;
+    }
+    .footer_start_child_four p{
+    font-size: 10px;
+    line-height: 17px;
+    }
+    .footer_start_child_four h1{
+        font-size: 18px;
+    }
+    .btn_fab a i{
+        font-size: 12px;
+      }
+.hre{
+    margin-top: 30px!important;
+}
+.footer_end{
+    margin: 2px;
+  }
+.footer_end p{
+    font-size: 10px!important;
+}
+.footer_end ul {
+    display: flex;
+    gap: 8px;
+  }
+  .footer_end p{
+  font-size: 6px;
+  }
+  .footer_end ul li a{
+  font-size: 10px;
+}
+
+}
+
+
+@media (min-width: 990px) and (max-width: 1199.9px){
+/* navbar start */
+
+.reklamas .reklama_block .box_rek .home-img .home-text .collection{
+  font-size: 15px!important;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center!important;
+  
+}
+
+.reklamas .categories_list ul li {
+padding:5px 10px;
+}
+.reklamas .categories_list ul li a {
+font-size: 10px;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .home-img-title{
+  font-size: 20px!important;
+  display: flex;
+  justify-content: center;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .cell{
+  font-size: 17px!important;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+.reklamas .reklama_block .box_rek .home-img .home-text .buy{
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-left: 50px;
+}
+
+.home-catalog{
+  gap: 10px!important;
+}
+.home-catalog .home-catalog-1{
+  width: 100px!important;
+  height: 80px!important;
+  margin-bottom: 10px!important;
+}
+.home-catalog .home-catalog-1 img{
+  width: 40px;
+}
+.home-catalog .home-catalog-1 .home-catalog-price{
+  font-size: 8px!important;
+}
+.home-catalog .home-catalog-1 .home-catalog-name{
+  font-size: 7px!important;
+}
+.swip{
+  margin-top: 20px!important;
+}
+.swiper-slide{
+  width: 100%!important;
+}
+.swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+  bottom: 0px!important;
+  left: 0;
+  width: 100%;
+}
+.swiper-slide img{
+  width: 300px;
+  height: 300px;
+}
+
+/* navbar & reklama end */
+/* shipping start */
+.shipping{
+  margin-top: 60px;
+}
+.shipping .payment h1{
+font-size: 16px;
+}
+.shipping .payment p{
+font-size: 12px;
+}
+
+/* shipping end */
+
+/* modenr collection start */
+.new_colection{
+justify-content: center!important;
+flex-direction: column;
+}
+.about{
+justify-content: center!important;
+gap: 10px!important;
+}
+.modern_colection{
+width: 49%;
+height: 100%!important;
+background-size: 100%;
+}
+.two_colection{
+width: 49%;   
+height: 70%;
+left: 0px;
+}
+.modern_colection h2{
+font-size: 14px!important;
+}
+.p_one{
+  font-size: 12px!important;
+}
+.p_two{
+  font-size: 12px!important;
+
+}
+.two_colection h2{
+  font-size: 12px!important;  
+}
+
+/* modenr collection end */
+
+/* sofas start */
+.TRENDING{
+  margin-top: 30px;
+}
+
+
+.sofas_images_1{
+  height: 300px!important;
+}
+.sofas_images .sofas_images_1 img{
+  width: 160px;
+}
+.sofas_images .sofas_images_1 h3{
+  bottom: 110px;
+  font-size: 15px;
+  line-height: 120%;
+}
+.sofas_images .sofas_images_1 p{
+  bottom: 110px;
+font-size: 12px;
+line-height: 130%;
+}
+.sofas_images .sofas_images_1 h4{
+  bottom: 175px;
+  width: 40px;
+  height: 20px;
+}
+.fontee{
+  bottom: 110px!important;
+  font-size: 14px!important;
+}
+.sofas_images .sofas_images_1 del{
+  bottom:110px!important;
+  font-size: 14px!important;
+}
+.sofas_images .sofas_images_1 .btn_icon button i{
+  font-size: 10px;
+}
+.sofas_images .sofas_images_1 .btn_icon{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  bottom: 130px;
+  left: 10px;
+  border: none;
+  gap: 8px;
+}
+.sofas_images .sofas_images_1 .btn_icon button{
+  width: 20px;
+  height: 20px;
+}
+
+/* sofas end */
+/* chair start */
+
+.SPECIAL h1{
+  font-size: 30px!important; 
+}
+.livingroom_sofa{
+  justify-content: center!important;
+  gap: 10px;
+}
+.LivingRoom_Furniture{
+  width: 100%;
+  height: 400px!important;
+  background-size: 100%;
+}
+.LivingRoom_Furniture h1{
+  top: 10px;
+  left: 20px;
+  font-size: 17px;
+  line-height: 15px;
+  }
+  .LivingRoom_Furniture p{
+    width: 40%;
+    top: 10px;
+    left: 20px;
+  font-size: 12px;
+  line-height: 16px;
+
+  }
+  .LivingRoom_Furniture .shop_btn{
+      font-size: 5px!important; 
+      width: 40px;
+    height: 10px;
+    margin-top: 10px;
+  }
+  .days{
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .day_btn{
+      font-size: 5px!important; 
+      width: 20px;
+    height: 20px;
+  }
+
+  .Modern_chair{
+      width: 100%;
+      height: 300px!important;
+      background-size: 100%;
+    }
+    .Modern_chair h1{
+
+      top: 10px;
+      left: 20px;
+      font-size: 17px;
+      line-height: 14px;
+    }
+    .Modern_chair p{
+      width: 40%;
+      top: 10px;
+      left: 20px;
+    font-size: 12px;
+    line-height: 16px;
+    }
+    .Modern_chair .shop_btn{
+      font-size: 5px!important; 
+      width: 40px;
+    height: 10px;
+    margin-top: 10px;
+    }
+
+/* chair end */
+/* 
+OUR PRODUCTS start */
+.OUR_PRODUCTS{
+  margin-top: 30px;
+}
+.chair_images_1{
+  height: 300px!important;
+}
+.chair_images .chair_images_1 img{
+  width: 160px;
+}
+.chair_images .chair_images_1 h3{
+  bottom: 110px;
+  font-size: 15px;
+  line-height: 120%;
+}
+.chair_images .chair_images_1 p{
+  bottom: 110px;
+font-size: 12px;
+line-height: 130%;
+}
+.chair_images .chair_images_1 h4{
+  bottom: 175px;
+  width: 40px;
+  height: 20px;
+}
+.fontee{
+  bottom: 110px!important;
+  font-size: 14px!important;
+}
+.chair_images .chair_images_1 del{
+  bottom:110px!important;
+  font-size: 14px!important;
+}
+.chair_images .chair_images_1 .btn_icon button i{
+  font-size: 10px;
+}
+.chair_images .chair_images_1 .btn_icon{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  bottom: 130px;
+  left: 10px;
+  border: none;
+  gap: 8px;
+}
+.chair_images .chair_images_1 .btn_icon button{
+  width: 20px;
+  height: 20px;
+}
+.pages{
+  margin-top: 50px;
+   width: 100%;
+ }
+ 
+ .pages_child_two{
+   gap: 100px;
+ }
+ .page_btn{
+   width: 130px;
+   height: 30px;
+ font-size: 15px;
+ margin-left: 100px;
+ }
+ .etcet{
+   gap: 10px;
+ }
+ .etcet button{
+ font-size: 15px;
+width: 50px;
+height: 30px;
+ }
+
+/* OUR PRODUCTS end */
+/* customer start */
+.Customer h1{
+font-size: 24px!important;
+}
+.Co-founder{
+  width: 100%;
+}
+.Co-founder div:nth-child(1){
+  width: 10%;
+}
+.Co-founder button{
+font-size: 40px;
+}
+.placeholder img{
+  width: 60px;
+  bottom: 30px;
+  }
+  .placeholder p{
+  font-size: 14px!important;
+  line-height: 150%;
+  }
+  .placeholder h1{
+   font-size: 16px!important;
+  line-height: 120%;
+  }
+  .placeholder h5{
+  font-size: 15px!important;
+  line-height: 125%;
+  }
+/* customer end */
+
+/* begineer start */
+.articles{
+  margin-top: 30px;
+}
+.articles h1{
+  font-size: 16px;
+  }
+  .begineer{
+      margin-top: 5px;
+  }
+  .begineer_child_one p {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 130%;
+    }
+    .begineer_child_one button{
+      width: 80px;
+      height: 13px;
+    font-size: 10px;
+    line-height: 130%;
+    }
+    .begineer_child_one h1 {
+      top: 40px;
+      left: 9px;
+    font-size: 16px;
+    line-height: 120%;
+    }
+    .begineer_child_one h5 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 130%;
+    }
+
+    .begineer_child_two p {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 130%;
+    }
+    .begineer_child_two button{
+      width: 80px;
+      height: 13px;
+    font-size: 10px;
+    line-height: 130%;
+    }
+    .begineer_child_two h1 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 120%;
+    }
+    .begineer_child_two h5 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 130%;
+    }
+    .bench{
+      margin-top: 5px;
+    }
+    .bench_child_one p {
+      top: 40px;
+      left: 9px;
+    font-size: 16px;
+    line-height: 130%;
+    }
+    .bench_child_one button{
+      width: 80px;
+      height: 13px;
+    font-size: 10px;
+    line-height: 130%;
+    }
+    .bench_child_one h1 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 120%;
+    }
+    .bench_child_one h5 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 130%;
+    }
+
+    
+    .bench_child_two p {
+      top: 40px;
+      left: 9px;
+    font-size: 16px;
+    line-height: 130%;
+    }
+    .bench_child_two button{
+      width: 80px;
+      height: 13px;
+    font-size: 10px;
+    line-height: 130%;
+    }
+    .bench_child_two h1 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 120%;
+    }
+    .bench_child_two h5 {
+      top: 40px;
+      left: 9px;
+    font-size: 15px;
+    line-height: 130%;
+    }
+/* begineer end */
+/* footer start */
+.footer_start{
+  margin-top: 50px;
+}
+.footer_start_child_one{
+  gap: 1px;
+}
+.footer_start_child_one img{
+  bottom: 8px;
+  }
+  .footer_start_child_one p{
+  font-size: 8px;
+  line-height: 15px;
+  }
+  .btn_fab{
+    gap: 5px;
+  }
+  .footer_start_child_two{
+    gap: 8px;
+    width: 15%!important;
+  }
+  .footer_start_child_two h1{
+      font-size: 18px;
+  }
+  .footer_start_child_two p{
+    font-size: 10px;
+    line-height: 15px;
+  
+  }
+  .footer_start_child_three{
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+  .footer_start_child_three p{
+  font-size: 10px;
+  line-height: 20px;
+  }
+  .footer_start_child_three h1{
+      font-size: 18px;
+  }
+  .footer_start_child_four p{
+  font-size: 10px;
+  line-height: 17px;
+  }
+  .footer_start_child_four h1{
+      font-size: 18px;
+  }
+  .btn_fab a i{
+      font-size: 12px;
+    }
+.hre{
+  margin-top: 30px!important;
+}
+.footer_end{
+  margin: 2px;
+}
+.footer_end p{
+  font-size: 10px!important;
+}
+.footer_end ul {
+  display: flex;
+  gap: 8px;
+}
+.footer_end p{
+font-size: 6px;
+}
+.footer_end ul li a{
+font-size: 10px;
+}
+}

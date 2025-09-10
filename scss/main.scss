@@ -1,0 +1,230 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Rubik", sans-serif;
+}
+.allPagesWidth {
+  width: 88%;
+  margin-left: 6%;
+}
+
+.start {
+  width: 100%;
+  background-color: #7ac751;
+  .allPagesWidth {
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    .right {
+      display: flex;
+      gap: 15px;
+      select {
+        background-color: transparent;
+        border: none;
+        font-style: normal;
+        font-weight: normal;
+        line-height: 19px;
+        color: #ffffff;
+        option {
+          font-size: 16px;
+        }
+      }
+      & select:focus {
+        outline: none;
+      }
+      .verticalLine {
+        border: 1.1px solid white;
+      }
+      .logIn_signIn a {
+        font-style: normal;
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 19px;
+        color: #ffffff;
+      }
+    }
+    .left a {
+      font-style: normal;
+      font-weight: normal;
+      font-size: 16px;
+      line-height: 19px;
+      color: #ffffff;
+    }
+  }
+}
+
+.search {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  .searchInput {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    // background-color: #f1f1f1;
+    input {
+      width: 70%;
+      height: 40px;
+      border: 3px solid #7ac751;
+      border-right: none;
+      border-radius: 7px 0 0 7px;
+      padding: 10px;
+      font-size: 15px;
+    }
+    & input:focus {
+      outline: none;
+    }
+    .line {
+      border: 3px solid #7ac751;
+      height: 40px;
+      border-left: none;
+      border-right: none;
+      width: 2px;
+      background-color: #f1f1f1;
+    }
+    select {
+      width: 21%;
+      height: 40px;
+      border: 3px solid #7ac751;
+      border-left: 2px solid rgba(227, 227, 227, 0.78);
+      border-right: none;
+      border-left: none;
+    }
+    & select:focus {
+      outline: none;
+    }
+    .btnSearch {
+      width: 7%;
+      height: 40px;
+      background-color: #7ac751;
+      border: none;
+      border-radius: 0 7px 7px 0;
+    }
+  }
+  .logo {
+    width: 147px;
+  }
+  .icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    img {
+      width: 25px;
+      cursor: pointer;
+    }
+    .shop_item {
+      position: relative;
+      span {
+        display: block;
+        position: absolute;
+        background-color: #7ac751;
+        padding: 5px 6px;
+        color: white;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 11px;
+        line-height: 8px;
+        color: #ffffff;
+        border-radius: 50%;
+        position: absolute;
+        top: -6px;
+        right: -12px;
+      }
+    }
+  }
+}
+
+.nav_container {
+  background-color: #f7f8fa;
+  .allPagesWidth {
+    .navbar {
+      display: flex;
+      align-items: center;
+      gap: 5%;
+      .categories {
+        width: 25%;
+        .btn_categories {
+          width: 100%;
+          padding: 10px 20px;
+          border: none;
+          background-color: #7ac751;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 20px;
+          color: white;
+          cursor: pointer;
+        }
+      }
+      .navs ul {
+        display: flex;
+        gap: 50px;
+        li a {
+          font-style: normal;
+          font-weight: normal;
+          font-size: 14px;
+          line-height: 17px;
+          color: #555555;
+        }
+      }
+    }
+  }
+}
+
+.reklamas {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  .categories_list {
+    width: 25%;
+    background-color: #f1f1f1;
+    ul {
+      width: 100%;
+      li {
+        border-bottom: 0.8px solid #e3e3e3;
+        padding: 10px 60px;
+        a {
+          font-style: normal;
+          font-weight: normal;
+          font-size: 14px;
+          line-height: 17px;
+          letter-spacing: 0.02em;
+          color: #555555;
+        }
+      }
+    }
+  }
+  .reklama_block{
+    width: 75%;
+    height: 65vh;
+    .box_rek{
+      background-color: #7ac751;
+      margin: 20px 20px 0 20px;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+.toggleCollection {
+  height: 0;
+  display: none;
+}
+
+.textCollepse{
+  font-size: 0;
+}
+.toggleWidth{
+  width: 100%!important;
+  .box_rek{
+    margin: 20px 0 0 0!important;
+  }
+}
